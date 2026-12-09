@@ -1,20 +1,20 @@
 {
-  "name": "mloda_community_time_bucketization",
-  "package": "mloda-community-time-bucketization",
-  "version": "1.0.0",
-  "title": "مكتبة mloda_community_time_bucketization — مكتبة mloda للغة APL للغة APL",
-  "description": "مكتبة mloda للغة APL. كلمات عربية للغة APL تلف حزمة mloda.",
-  "entry": "mloda_community_time_bucketization_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mloda-community-time-bucketization"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mloda_community_time_bucketization"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mloda_community_time_bucketization"
+ "name": "mloda_community_time_bucketization",
+ "package": "mloda-community-time-bucketization",
+ "version": "1.0.0",
+ "title": "مكتبة mloda_community_time_bucketization للغة APL",
+ "description": "مكتبة mloda للغة APL. كلمات عربية للغة APL تلف حزمة mloda.",
+ "entry": "mloda_community_time_bucketization_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mloda-community-time-bucketization"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mloda_community_time_bucketization"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mloda_community_time_bucketization"
 }
