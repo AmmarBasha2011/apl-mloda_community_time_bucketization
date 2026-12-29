@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة mloda_community_time_bucketization للغة APL
 
 مكتبة mloda للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mloda`.
